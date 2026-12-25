@@ -23,6 +23,12 @@ Password Nest keeps every password encrypted on your own devices behind one mast
 **다른 비밀번호 관리자에서 옮겨 오려면?**
 Chrome·Safari·1Password·Bitwarden·LastPass에서 CSV로 내보낸 뒤, 설정 › CSV 가져오기에서 고르세요. 가져온 뒤에는 CSV 파일을 지우세요(암호화되어 있지 않습니다).
 
+**가족이나 동료와 비밀번호를 함께 쓰려면?**
+버전 1.1.0부터 설정 › 공유 그룹에서 그룹을 만들고 QR이나 초대 코드로 초대하세요. 그룹에 넣은 로그인만 멤버와 공유되고, 내 보관함은 공유되지 않습니다. 내용은 기기에서 암호화되어 개발자도 읽을 수 없습니다.
+
+**공유 정보를 지우려면?**
+모든 그룹에서 나온 뒤 설정 › 공유 그룹 › 내 공유 정보 삭제를 누르세요. 앱을 쓸 수 없으면 위 이메일로 요청해 주세요.
+
 **지운 항목을 되살리려면?**
 휴지통에서 30일 동안 복원할 수 있습니다.
 
@@ -39,6 +45,12 @@ Keep sync on, or save an encrypted backup in Settings › Save Encrypted Backup 
 
 **Coming from another password manager?**
 Export a CSV from Chrome, Safari, 1Password, Bitwarden or LastPass and choose it in Settings › Import CSV. Delete the CSV afterwards: it isn’t encrypted.
+
+**How do I share passwords with family or coworkers?**
+From version 1.1.0, create a group in Settings › Shared groups and invite people with a QR or invite code. Only the logins you put in the group are shared; your own vault is not. Everything is encrypted on your device, so not even the developer can read it.
+
+**How do I delete my sharing data?**
+Leave all groups, then choose Settings › Shared groups › Delete my sharing data. If you no longer have the app, write to the email above.
 
 **Restoring a deleted item?**
 Deleted items can be restored from the trash for 30 days.
